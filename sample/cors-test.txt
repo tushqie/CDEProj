@@ -1,0 +1,15 @@
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+HTTP/2 401 
+date: Thu, 12 Nov 2026 14:57:49 GMT
+content-length: 0
+www-authenticate: tunnel
+x-content-type-options: nosniff
+ratelimit-limit: HttpRequestRatePerPort:1500/m
+ratelimit-remaining: HttpRequestRatePerPort:1499
+ratelimit-reset: HttpRequestRatePerPort:18s
+vssaas-request-id: aa5571e7-55fa-48c1-9d80-83ce4fa0b7d8
+strict-transport-security: max-age=31536000; includeSubDomains
+x-served-by: tunnels-prod-rel-euw-v3-cluster
+
