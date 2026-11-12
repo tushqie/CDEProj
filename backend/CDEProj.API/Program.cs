@@ -6,6 +6,17 @@ var builder = WebApplication.CreateBuilder(args);
 // Add Controllers
 builder.Services.AddControllers();
 
+// Configure CORS
+builder.Services.AddCors(options =>
+{
+    options.AddPolicy("AllowFrontend", policy =>
+        {
+                policy.AllowAnyOrigin()
+                              .AllowAnyHeader()
+                                            .AllowAnyMethod();
+                                                });
+                                                });
+
 // Configure SQL Server
 builder.Services.AddDbContext<ApplicationDbContext>(options =>
     options.UseSqlServer(
@@ -25,6 +36,8 @@ builder.Services.AddDbContext<ApplicationDbContext>(options =>
                     }
 
                     app.UseHttpsRedirection();
+
+                    app.UseCors("AllowFrontend");
 
                     app.UseAuthorization();
 
