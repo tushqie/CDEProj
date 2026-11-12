@@ -1,0 +1,22 @@
+# .NET generated files
+**/bin/
+**/obj/
+
+# Node dependencies and builds
+**/node_modules/
+**/dist/
+
+# Environment and secrets
+**/.env
+**/.env.*
+!**/.env.example
+**/secrets.json
+
+# IDE files
+.vscode/
+.vs/
+*.user
+*.suo
+
+# Logs
+*.log
