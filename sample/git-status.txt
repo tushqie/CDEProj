@@ -1,0 +1,25 @@
+On branch main
+Your branch and 'origin/main' have diverged,
+and have 1 and 2 different commits each, respectively.
+  (use "git pull" if you want to integrate the remote branch with yours)
+
+You have unmerged paths.
+  (fix conflicts and run "git commit")
+  (use "git merge --abort" to abort the merge)
+
+Unmerged paths:
+  (use "git add <file>..." to mark resolution)
+	both modified:   bin/Debug/net10.0/CDEProj.API.dll
+	both modified:   bin/Debug/net10.0/CDEProj.API.pdb
+	both modified:   obj/Debug/net10.0/CDEProj.API.dll
+	both modified:   obj/Debug/net10.0/CDEProj.API.pdb
+	both modified:   obj/Debug/net10.0/ref/CDEProj.API.dll
+	both modified:   obj/Debug/net10.0/refint/CDEProj.API.dll
+	both modified:   obj/Debug/net10.0/rjsmcshtml.dswa.cache.json
+	both modified:   obj/Debug/net10.0/rjsmrazor.dswa.cache.json
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	../../sample/git-status.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
